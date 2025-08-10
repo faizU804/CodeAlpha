@@ -1,0 +1,66 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body{
+    background-color: #c677d5;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 5%;
+    padding: 5%;
+}
+
+.container:hover{
+ background-color: #1f76c7;
+ scale: 0.9;
+ transition: all ease-in-out 1s;
+  border-radius: 30%;  
+
+}
+
+h1{
+    font-size: 40px;
+    color: white;
+}
+
+input{
+    padding: 5px;
+    width: 20%;
+}
+
+#calculate{
+    padding: 10px;
+    border-radius: 50%;
+    font-size: larger;
+    font-weight: 700;
+    color: rgb(42, 184, 10);
+    background-color: rgb(146, 50, 156);
+    text-decoration: dotted;
+    border-style: dotted;
+}
+
+#calculate:hover{
+    scale: 1.2;
+    transition: all ease-in-out 0.5s;
+}
+
+
+#result{
+    padding: 10px;
+    border-radius: 20%;
+    /* border-style: dashed; */
+   
+}
+#result:hover{
+    scale: 1.2;
+    transition: all ease-in-out 0.5s;
+    background-color: rgb(58, 20, 58);
+    color: rgb(230, 232, 228);
+}
